@@ -1,0 +1,933 @@
+[09:23:50] Server started on port 8080
+[09:24:00] CLIENT GET http://localhost:8080/
+[09:24:00] CLIENT GET http://localhost:8080/
+[09:24:00] CLIENT GET http://localhost:8080/
+[09:24:00] [GET] /
+[09:24:00] [GET] /
+[09:24:00] [200] GET / - 55ms
+[09:24:00] [200] GET / - 55ms
+[09:24:00] [200] GET / - 56ms
+[09:24:00] CLIENT RESPONSE [200] 96ms
+[09:24:00] CLIENT RESPONSE [200] 165ms
+[09:24:00] CLIENT RESPONSE [200] 102ms
+[09:24:05] CLIENT GET http://localhost:8080/
+[09:24:05] [GET] /
+[09:24:05] [200] GET / - 1ms
+[09:24:05] CLIENT RESPONSE [200] 10ms
+[09:24:09] CLIENT GET http://localhost:8080/
+[09:24:09] [GET] /
+[09:24:09] [200] GET / - 1ms
+[09:24:09] CLIENT RESPONSE [200] 7ms
+[09:24:14] CLIENT GET http://localhost:8080/
+[09:24:14] [GET] /
+[09:24:14] [200] GET / - 5ms
+[09:24:14] CLIENT RESPONSE [200] 11ms
+[09:24:14] CLIENT GET http://localhost:8080/
+[09:24:14] [GET] /
+[09:24:14] [200] GET / - 1ms
+[09:24:14] CLIENT RESPONSE [200] 12ms
+[09:24:14] CLIENT GET http://localhost:8080/
+[09:24:14] [GET] /
+[09:24:14] [200] GET / - 1ms
+[09:24:14] CLIENT RESPONSE [200] 11ms
+[09:24:14] CLIENT GET http://localhost:8080/
+[09:24:14] [GET] /
+[09:24:14] [200] GET / - 1ms
+[09:24:14] CLIENT RESPONSE [200] 13ms
+[09:24:14] CLIENT GET http://localhost:8080/
+[09:24:14] [GET] /
+[09:24:14] [200] GET / - 2ms
+[09:24:14] CLIENT RESPONSE [200] 6ms
+[09:24:14] CLIENT GET http://localhost:8080/
+[09:24:14] [GET] /
+[09:24:14] [200] GET / - 2ms
+[09:24:14] CLIENT RESPONSE [200] 7ms
+[09:24:14] CLIENT GET http://localhost:8080/
+[09:24:14] [GET] /
+[09:24:14] [200] GET / - 0ms
+[09:24:14] CLIENT RESPONSE [200] 12ms
+[09:24:15] CLIENT GET http://localhost:8080/
+[09:24:15] [GET] /
+[09:24:15] [200] GET / - 2ms
+[09:24:15] CLIENT RESPONSE [200] 5ms
+[09:24:15] CLIENT GET http://localhost:8080/
+[09:24:15] [GET] /
+[09:24:15] [200] GET / - 0ms
+[09:24:15] CLIENT RESPONSE [200] 12ms
+[09:24:15] CLIENT GET http://localhost:8080/
+[09:24:15] [GET] /
+[09:24:15] [200] GET / - 0ms
+[09:24:15] CLIENT RESPONSE [200] 13ms
+[09:24:15] CLIENT GET http://localhost:8080/
+[09:24:15] [GET] /
+[09:24:15] [200] GET / - 0ms
+[09:24:15] CLIENT RESPONSE [200] 13ms
+[09:24:15] CLIENT GET http://localhost:8080/
+[09:24:15] [GET] /
+[09:24:15] [200] GET / - 4ms
+[09:24:15] CLIENT RESPONSE [200] 15ms
+[09:24:15] CLIENT GET http://localhost:8080/
+[09:24:15] [GET] /
+[09:24:15] [200] GET / - 0ms
+[09:24:15] CLIENT RESPONSE [200] 11ms
+[09:24:15] CLIENT GET http://localhost:8080/
+[09:24:15] [GET] /
+[09:24:15] [200] GET / - 1ms
+[09:24:15] CLIENT RESPONSE [200] 11ms
+[09:24:16] CLIENT GET http://localhost:8080/
+[09:24:16] [GET] /
+[09:24:16] [200] GET / - 0ms
+[09:24:16] CLIENT RESPONSE [200] 5ms
+[09:24:16] CLIENT GET http://localhost:8080/
+[09:24:16] [GET] /
+[09:24:16] [200] GET / - 1ms
+[09:24:16] CLIENT RESPONSE [200] 12ms
+[09:24:16] CLIENT GET http://localhost:8080/
+[09:24:16] [GET] /
+[09:24:16] [200] GET / - 0ms
+[09:24:16] CLIENT RESPONSE [200] 5ms
+[09:24:16] CLIENT GET http://localhost:8080/
+[09:24:16] [GET] /
+[09:24:16] [200] GET / - 1ms
+[09:24:16] CLIENT RESPONSE [200] 19ms
+[09:24:16] CLIENT GET http://localhost:8080/
+[09:24:16] [GET] /
+[09:24:16] [200] GET / - 1ms
+[09:24:16] CLIENT RESPONSE [200] 12ms
+[09:24:16] CLIENT GET http://localhost:8080/
+[09:24:16] [GET] /
+[09:24:16] [200] GET / - 1ms
+[09:24:16] CLIENT RESPONSE [200] 13ms
+[09:24:16] CLIENT GET http://localhost:8080/
+[09:24:16] [GET] /
+[09:24:16] [200] GET / - 0ms
+[09:24:16] CLIENT RESPONSE [200] 5ms
+[09:24:17] CLIENT GET http://localhost:8080/
+[09:24:17] [GET] /
+[09:24:17] [200] GET / - 1ms
+[09:24:17] CLIENT RESPONSE [200] 13ms
+[09:24:17] CLIENT GET http://localhost:8080/
+[09:24:17] [GET] /
+[09:24:17] [200] GET / - 1ms
+[09:24:17] CLIENT RESPONSE [200] 15ms
+[09:24:17] CLIENT GET http://localhost:8080/
+[09:24:17] [GET] /
+[09:24:17] [200] GET / - 1ms
+[09:24:17] CLIENT RESPONSE [200] 13ms
+[09:24:17] CLIENT GET http://localhost:8080/
+[09:24:17] [GET] /
+[09:24:17] [200] GET / - 1ms
+[09:24:17] CLIENT RESPONSE [200] 12ms
+[09:24:17] CLIENT GET http://localhost:8080/
+[09:24:17] [GET] /
+[09:24:17] [200] GET / - 4ms
+[09:24:17] CLIENT RESPONSE [200] 16ms
+[09:24:17] CLIENT GET http://localhost:8080/
+[09:24:17] [GET] /
+[09:24:17] [200] GET / - 1ms
+[09:24:17] CLIENT RESPONSE [200] 12ms
+[09:24:17] CLIENT GET http://localhost:8080/
+[09:24:17] [GET] /
+[09:24:17] [200] GET / - 4ms
+[09:24:17] CLIENT RESPONSE [200] 16ms
+[09:24:18] CLIENT GET http://localhost:8080/
+[09:24:18] [GET] /
+[09:24:18] [200] GET / - 0ms
+[09:24:18] CLIENT RESPONSE [200] 8ms
+[09:24:18] CLIENT GET http://localhost:8080/
+[09:24:18] [GET] /
+[09:24:18] [200] GET / - 1ms
+[09:24:18] CLIENT RESPONSE [200] 14ms
+[09:24:18] CLIENT GET http://localhost:8080/
+[09:24:18] [GET] /
+[09:24:18] [200] GET / - 1ms
+[09:24:18] CLIENT RESPONSE [200] 21ms
+[09:24:18] CLIENT GET http://localhost:8080/
+[09:24:18] [GET] /
+[09:24:18] [200] GET / - 1ms
+[09:24:18] CLIENT RESPONSE [200] 14ms
+[09:24:18] CLIENT GET http://localhost:8080/
+[09:24:18] [GET] /
+[09:24:18] [200] GET / - 1ms
+[09:24:18] CLIENT RESPONSE [200] 13ms
+[09:24:18] CLIENT GET http://localhost:8080/
+[09:24:18] [GET] /
+[09:24:18] [200] GET / - 1ms
+[09:24:18] CLIENT RESPONSE [200] 14ms
+[09:24:19] CLIENT GET http://localhost:8080/
+[09:24:19] [GET] /
+[09:24:19] [200] GET / - 1ms
+[09:24:19] CLIENT RESPONSE [200] 13ms
+[09:24:19] CLIENT GET http://localhost:8080/
+[09:24:19] [GET] /
+[09:24:19] [200] GET / - 1ms
+[09:24:19] CLIENT RESPONSE [200] 12ms
+[09:24:19] CLIENT GET http://localhost:8080/
+[09:24:19] [GET] /
+[09:24:19] [200] GET / - 1ms
+[09:24:19] CLIENT RESPONSE [200] 13ms
+[09:24:19] CLIENT GET http://localhost:8080/
+[09:24:19] [GET] /
+[09:24:19] [200] GET / - 1ms
+[09:24:19] CLIENT RESPONSE [200] 18ms
+[09:24:19] CLIENT GET http://localhost:8080/
+[09:24:19] [GET] /
+[09:24:19] [200] GET / - 1ms
+[09:24:19] CLIENT RESPONSE [200] 13ms
+[09:24:19] CLIENT GET http://localhost:8080/
+[09:24:19] [GET] /
+[09:24:19] [200] GET / - 1ms
+[09:24:19] CLIENT RESPONSE [200] 13ms
+[09:24:19] CLIENT GET http://localhost:8080/
+[09:24:19] [GET] /
+[09:24:20] [200] GET / - 1ms
+[09:24:20] CLIENT RESPONSE [200] 13ms
+[09:24:20] CLIENT GET http://localhost:8080/
+[09:24:20] [GET] /
+[09:24:20] [200] GET / - 1ms
+[09:24:20] CLIENT RESPONSE [200] 13ms
+[09:24:20] CLIENT GET http://localhost:8080/
+[09:24:20] [GET] /
+[09:24:20] [200] GET / - 1ms
+[09:24:20] CLIENT RESPONSE [200] 13ms
+[09:24:20] CLIENT GET http://localhost:8080/
+[09:24:20] [GET] /
+[09:24:20] [200] GET / - 1ms
+[09:24:20] CLIENT RESPONSE [200] 15ms
+[09:24:20] CLIENT GET http://localhost:8080/
+[09:24:20] [GET] /
+[09:24:20] [200] GET / - 1ms
+[09:24:20] CLIENT RESPONSE [200] 12ms
+[09:24:20] CLIENT GET http://localhost:8080/
+[09:24:20] [GET] /
+[09:24:20] [200] GET / - 1ms
+[09:24:20] CLIENT RESPONSE [200] 12ms
+[09:24:29] CLIENT POST http://localhost:8080/
+[09:24:29] [POST] /
+[09:24:29] [200] POST / - 5ms
+[09:24:29] CLIENT RESPONSE [200] 14ms
+[09:24:32] CLIENT POST http://localhost:8080/
+[09:24:32] [POST] /
+[09:24:32] [200] POST / - 0ms
+[09:24:32] CLIENT RESPONSE [200] 7ms
+[09:24:35] CLIENT POST http://localhost:8080/
+[09:24:35] [POST] /
+[09:24:35] [200] POST / - 1ms
+[09:24:35] CLIENT RESPONSE [200] 9ms
+[09:24:37] CLIENT POST http://localhost:8080/
+[09:24:37] [POST] /
+[09:24:37] [200] POST / - 1ms
+[09:24:37] CLIENT RESPONSE [200] 7ms
+[09:24:43] CLIENT POST http://localhost:8080/
+[09:24:43] [POST] /
+[09:24:43] [200] POST / - 0ms
+[09:24:43] CLIENT RESPONSE [200] 5ms
+[09:37:48] Server stopped
+[09:41:27] CLIENT POST http://localhost:8080/
+[09:41:31] CLIENT ERROR [4119ms]: Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение. (localhost:8080)
+[09:41:38] CLIENT GET http://localhost:8080/
+[09:41:42] CLIENT ERROR [4099ms]: Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение. (localhost:8080)
+[09:41:43] Server started on port 8080
+[09:41:45] CLIENT GET http://localhost:8080/
+[09:41:45] [GET] /
+[09:41:45] [200] GET / - 5ms
+[09:41:45] CLIENT RESPONSE [200] 38ms
+[09:41:55] CLIENT POST http://localhost:8080/
+[09:41:55] [POST] /
+[09:41:55] [400] POST / - 7ms
+[09:41:55] CLIENT RESPONSE [400] 28ms
+[09:42:02] CLIENT POST http://localhost:8080/
+[09:42:02] [POST] /
+[09:42:02] [200] POST / - 0ms
+[09:42:02] CLIENT RESPONSE [200] 4ms
+[09:43:00] CLIENT POST http://localhost:8080/
+[09:43:00] [POST] /
+[09:43:00] [200] POST / - 0ms
+[09:43:00] CLIENT RESPONSE [200] 11ms
+[09:43:06] CLIENT POST http://localhost:8080/
+[09:43:06] [POST] /
+[09:43:06] [200] POST / - 0ms
+[09:43:06] CLIENT RESPONSE [200] 33ms
+[09:43:10] CLIENT GET http://localhost:8080/
+[09:43:10] [GET] /
+[09:43:11] [200] GET / - 4ms
+[09:43:11] CLIENT RESPONSE [200] 28ms
+[09:43:16] CLIENT GET http://localhost:8080/
+[09:43:16] [GET] /
+[09:43:16] [200] GET / - 0ms
+[09:43:16] CLIENT RESPONSE [200] 24ms
+[09:44:14] Server stopped
+[09:44:23] CLIENT GET http://localhost:8080/
+[09:44:24] CLIENT GET http://localhost:8080/
+[09:44:24] CLIENT GET http://localhost:8080/
+[09:44:24] CLIENT GET http://localhost:8080/
+[09:44:24] CLIENT GET http://localhost:8080/
+[09:44:24] CLIENT GET http://localhost:8080/
+[09:44:24] CLIENT GET http://localhost:8080/
+[09:44:24] CLIENT GET http://localhost:8080/
+[09:44:24] CLIENT GET http://localhost:8080/
+[09:44:25] CLIENT GET http://localhost:8080/
+[09:44:25] CLIENT GET http://localhost:8080/
+[09:44:25] CLIENT GET http://localhost:8080/
+[09:44:25] CLIENT GET http://localhost:8080/
+[09:44:25] CLIENT GET http://localhost:8080/
+[09:44:25] CLIENT GET http://localhost:8080/
+[09:44:25] CLIENT GET http://localhost:8080/
+[09:44:25] CLIENT GET http://localhost:8080/
+[09:44:26] CLIENT GET http://localhost:8080/
+[09:44:26] CLIENT GET http://localhost:8080/
+[09:44:26] CLIENT GET http://localhost:8080/
+[09:44:26] CLIENT GET http://localhost:8080/
+[09:44:26] CLIENT GET http://localhost:8080/
+[09:44:26] CLIENT GET http://localhost:8080/
+[09:44:26] CLIENT GET http://localhost:8080/
+[09:44:26] CLIENT GET http://localhost:8080/
+[09:44:27] CLIENT GET http://localhost:8080/
+[09:44:27] CLIENT GET http://localhost:8080/
+[09:44:27] CLIENT GET http://localhost:8080/
+[09:44:27] CLIENT GET http://localhost:8080/
+[09:44:27] CLIENT GET http://localhost:8080/
+[09:44:27] CLIENT GET http://localhost:8080/
+[09:44:27] CLIENT GET http://localhost:8080/
+[09:44:28] CLIENT GET http://localhost:8080/
+[09:44:28] CLIENT ERROR [4224ms]: Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение. (localhost:8080)
+[09:44:28] CLIENT ERROR [4119ms]: Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение. (localhost:8080)
+[09:44:28] CLIENT GET http://localhost:8080/
+[09:44:28] CLIENT ERROR [4088ms]: Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение. (localhost:8080)
+[09:44:28] CLIENT GET http://localhost:8080/
+[09:44:28] CLIENT ERROR [4086ms]: Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение. (localhost:8080)
+[09:44:28] CLIENT GET http://localhost:8080/
+[09:44:28] CLIENT ERROR [4087ms]: Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение. (localhost:8080)
+[09:44:28] CLIENT GET http://localhost:8080/
+[09:44:28] CLIENT ERROR [4086ms]: Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение. (localhost:8080)
+[09:44:28] CLIENT GET http://localhost:8080/
+[09:44:28] CLIENT ERROR [4084ms]: Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение. (localhost:8080)
+[09:44:28] CLIENT ERROR [4085ms]: Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение. (localhost:8080)
+[09:44:28] CLIENT GET http://localhost:8080/
+[09:44:29] CLIENT ERROR [4083ms]: Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение. (localhost:8080)
+[09:44:29] CLIENT GET http://localhost:8080/
+[09:44:29] CLIENT ERROR [4085ms]: Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение. (localhost:8080)
+[09:44:29] CLIENT ERROR [4084ms]: Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение. (localhost:8080)
+[09:44:29] CLIENT ERROR [4084ms]: Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение. (localhost:8080)
+[09:44:29] CLIENT ERROR [4082ms]: Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение. (localhost:8080)
+[09:44:29] CLIENT ERROR [4081ms]: Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение. (localhost:8080)
+[09:44:29] CLIENT ERROR [4083ms]: Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение. (localhost:8080)
+[09:44:29] CLIENT ERROR [4083ms]: Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение. (localhost:8080)
+[09:44:30] CLIENT ERROR [4083ms]: Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение. (localhost:8080)
+[09:44:30] CLIENT ERROR [4081ms]: Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение. (localhost:8080)
+[09:44:30] CLIENT ERROR [4079ms]: Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение. (localhost:8080)
+[09:44:30] CLIENT ERROR [4078ms]: Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение. (localhost:8080)
+[09:44:30] CLIENT ERROR [4076ms]: Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение. (localhost:8080)
+[09:44:30] CLIENT ERROR [4074ms]: Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение. (localhost:8080)
+[09:44:30] CLIENT ERROR [4075ms]: Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение. (localhost:8080)
+[09:44:30] CLIENT ERROR [4075ms]: Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение. (localhost:8080)
+[09:44:31] CLIENT ERROR [4075ms]: Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение. (localhost:8080)
+[09:44:31] CLIENT ERROR [4075ms]: Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение. (localhost:8080)
+[09:44:31] CLIENT ERROR [4074ms]: Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение. (localhost:8080)
+[09:44:31] CLIENT ERROR [4079ms]: Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение. (localhost:8080)
+[09:44:31] CLIENT ERROR [4071ms]: Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение. (localhost:8080)
+[09:44:31] CLIENT ERROR [4082ms]: Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение. (localhost:8080)
+[09:44:31] CLIENT ERROR [4082ms]: Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение. (localhost:8080)
+[09:44:32] CLIENT ERROR [4080ms]: Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение. (localhost:8080)
+[09:44:32] CLIENT ERROR [4077ms]: Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение. (localhost:8080)
+[09:44:32] CLIENT ERROR [4077ms]: Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение. (localhost:8080)
+[09:44:32] CLIENT ERROR [4077ms]: Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение. (localhost:8080)
+[09:44:32] CLIENT ERROR [4081ms]: Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение. (localhost:8080)
+[09:44:32] CLIENT ERROR [4076ms]: Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение. (localhost:8080)
+[09:44:32] CLIENT ERROR [4072ms]: Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение. (localhost:8080)
+[09:44:32] CLIENT ERROR [4078ms]: Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение. (localhost:8080)
+[09:44:33] CLIENT ERROR [4081ms]: Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение. (localhost:8080)
+[09:44:41] CLIENT GET http://localhost:8080/
+[09:44:45] CLIENT POST http://localhost:8080/
+[09:44:46] CLIENT ERROR [4090ms]: Подключение не установлено, т.к. конечный компьютер отверг запрос на подключение. (localhost:8080)
+[09:44:49] Server started on port 8080
+[09:44:49] [POST] /
+[09:44:49] [200] POST / - 87ms
+[09:44:49] CLIENT RESPONSE [200] 3687ms
+[09:44:53] Server stopped
+[09:45:00] Server started on port 8080
+[09:45:03] CLIENT GET http://localhost:8080/
+[09:45:03] [GET] /
+[09:45:03] CLIENT GET http://localhost:8080/
+[09:45:03] [GET] /
+[09:45:03] [200] GET / - 4ms
+[09:45:03] [200] GET / - 51ms
+[09:45:03] CLIENT RESPONSE [200] 20ms
+[09:45:03] CLIENT RESPONSE [200] 153ms
+[09:45:03] CLIENT GET http://localhost:8080/
+[09:45:03] [GET] /
+[09:45:03] [200] GET / - 1ms
+[09:45:03] CLIENT RESPONSE [200] 20ms
+[09:45:03] CLIENT GET http://localhost:8080/
+[09:45:03] [GET] /
+[09:45:03] [200] GET / - 0ms
+[09:45:03] CLIENT RESPONSE [200] 6ms
+[09:45:03] CLIENT GET http://localhost:8080/
+[09:45:03] [GET] /
+[09:45:03] [200] GET / - 0ms
+[09:45:03] CLIENT RESPONSE [200] 6ms
+[09:45:03] CLIENT GET http://localhost:8080/
+[09:45:03] [GET] /
+[09:45:03] [200] GET / - 1ms
+[09:45:03] CLIENT RESPONSE [200] 6ms
+[09:45:04] CLIENT GET http://localhost:8080/
+[09:45:04] [GET] /
+[09:45:04] [200] GET / - 0ms
+[09:45:04] CLIENT RESPONSE [200] 4ms
+[09:45:04] CLIENT GET http://localhost:8080/
+[09:45:04] [GET] /
+[09:45:04] [200] GET / - 0ms
+[09:45:04] CLIENT RESPONSE [200] 4ms
+[09:45:04] CLIENT GET http://localhost:8080/
+[09:45:04] [GET] /
+[09:45:04] [200] GET / - 0ms
+[09:45:04] CLIENT RESPONSE [200] 6ms
+[09:45:04] CLIENT GET http://localhost:8080/
+[09:45:04] [GET] /
+[09:45:04] [200] GET / - 0ms
+[09:45:04] CLIENT RESPONSE [200] 6ms
+[09:45:04] CLIENT GET http://localhost:8080/
+[09:45:04] [GET] /
+[09:45:04] [200] GET / - 1ms
+[09:45:04] CLIENT RESPONSE [200] 7ms
+[09:45:04] CLIENT GET http://localhost:8080/
+[09:45:04] [GET] /
+[09:45:04] [200] GET / - 0ms
+[09:45:04] CLIENT RESPONSE [200] 6ms
+[09:45:04] CLIENT GET http://localhost:8080/
+[09:45:04] [GET] /
+[09:45:04] [200] GET / - 0ms
+[09:45:04] CLIENT RESPONSE [200] 3ms
+[09:45:05] CLIENT GET http://localhost:8080/
+[09:45:05] [GET] /
+[09:45:05] [200] GET / - 0ms
+[09:45:05] CLIENT RESPONSE [200] 6ms
+[09:45:05] CLIENT GET http://localhost:8080/
+[09:45:05] [GET] /
+[09:45:05] [200] GET / - 0ms
+[09:45:05] CLIENT RESPONSE [200] 4ms
+[09:45:05] CLIENT GET http://localhost:8080/
+[09:45:05] [GET] /
+[09:45:05] [200] GET / - 0ms
+[09:45:05] CLIENT RESPONSE [200] 4ms
+[09:45:05] CLIENT GET http://localhost:8080/
+[09:45:05] [GET] /
+[09:45:05] [200] GET / - 0ms
+[09:45:05] CLIENT RESPONSE [200] 7ms
+[09:45:05] CLIENT GET http://localhost:8080/
+[09:45:05] [GET] /
+[09:45:05] [200] GET / - 0ms
+[09:45:05] CLIENT RESPONSE [200] 4ms
+[09:45:05] CLIENT GET http://localhost:8080/
+[09:45:05] [GET] /
+[09:45:05] [200] GET / - 0ms
+[09:45:05] CLIENT RESPONSE [200] 4ms
+[09:45:05] CLIENT GET http://localhost:8080/
+[09:45:05] [GET] /
+[09:45:05] [200] GET / - 0ms
+[09:45:05] CLIENT RESPONSE [200] 5ms
+[09:45:06] CLIENT GET http://localhost:8080/
+[09:45:06] [GET] /
+[09:45:06] [200] GET / - 0ms
+[09:45:06] CLIENT RESPONSE [200] 4ms
+[09:45:06] CLIENT GET http://localhost:8080/
+[09:45:06] [GET] /
+[09:45:06] [200] GET / - 0ms
+[09:45:06] CLIENT RESPONSE [200] 5ms
+[09:45:06] CLIENT GET http://localhost:8080/
+[09:45:06] [GET] /
+[09:45:06] [200] GET / - 0ms
+[09:45:06] CLIENT RESPONSE [200] 5ms
+[09:45:06] CLIENT GET http://localhost:8080/
+[09:45:06] [GET] /
+[09:45:06] [200] GET / - 0ms
+[09:45:06] CLIENT RESPONSE [200] 3ms
+[09:45:06] CLIENT GET http://localhost:8080/
+[09:45:06] [GET] /
+[09:45:06] [200] GET / - 0ms
+[09:45:06] CLIENT RESPONSE [200] 3ms
+[09:45:06] CLIENT GET http://localhost:8080/
+[09:45:06] [GET] /
+[09:45:06] [200] GET / - 0ms
+[09:45:06] CLIENT RESPONSE [200] 6ms
+[09:45:06] CLIENT GET http://localhost:8080/
+[09:45:06] [GET] /
+[09:45:06] [200] GET / - 0ms
+[09:45:06] CLIENT RESPONSE [200] 3ms
+[09:45:06] CLIENT GET http://localhost:8080/
+[09:45:06] [GET] /
+[09:45:06] [200] GET / - 0ms
+[09:45:06] CLIENT RESPONSE [200] 6ms
+[09:45:07] CLIENT GET http://localhost:8080/
+[09:45:07] [GET] /
+[09:45:07] [200] GET / - 0ms
+[09:45:07] CLIENT RESPONSE [200] 3ms
+[09:45:07] CLIENT GET http://localhost:8080/
+[09:45:07] [GET] /
+[09:45:07] [200] GET / - 0ms
+[09:45:07] CLIENT RESPONSE [200] 5ms
+[09:45:07] CLIENT GET http://localhost:8080/
+[09:45:07] [GET] /
+[09:45:07] [200] GET / - 0ms
+[09:45:07] CLIENT RESPONSE [200] 3ms
+[09:45:07] CLIENT GET http://localhost:8080/
+[09:45:07] [GET] /
+[09:45:07] [200] GET / - 0ms
+[09:45:07] CLIENT RESPONSE [200] 3ms
+[09:45:07] CLIENT GET http://localhost:8080/
+[09:45:07] [GET] /
+[09:45:07] [200] GET / - 1ms
+[09:45:07] CLIENT RESPONSE [200] 6ms
+[09:45:07] CLIENT GET http://localhost:8080/
+[09:45:07] [GET] /
+[09:45:07] [200] GET / - 0ms
+[09:45:07] CLIENT RESPONSE [200] 4ms
+[09:45:08] CLIENT GET http://localhost:8080/
+[09:45:08] [GET] /
+[09:45:08] [200] GET / - 0ms
+[09:45:08] CLIENT RESPONSE [200] 4ms
+[09:45:08] CLIENT GET http://localhost:8080/
+[09:45:08] [GET] /
+[09:45:08] [200] GET / - 0ms
+[09:45:08] CLIENT RESPONSE [200] 3ms
+[09:45:08] CLIENT GET http://localhost:8080/
+[09:45:08] [GET] /
+[09:45:08] [200] GET / - 1ms
+[09:45:08] CLIENT RESPONSE [200] 6ms
+[09:45:08] CLIENT GET http://localhost:8080/
+[09:45:08] [GET] /
+[09:45:08] [200] GET / - 0ms
+[09:45:08] CLIENT RESPONSE [200] 3ms
+[09:45:08] CLIENT GET http://localhost:8080/
+[09:45:08] [GET] /
+[09:45:08] [200] GET / - 0ms
+[09:45:08] CLIENT RESPONSE [200] 5ms
+[09:45:08] CLIENT GET http://localhost:8080/
+[09:45:08] [GET] /
+[09:45:08] [200] GET / - 1ms
+[09:45:08] CLIENT RESPONSE [200] 6ms
+[09:45:10] CLIENT GET http://localhost:8080/
+[09:45:10] [GET] /
+[09:45:10] [200] GET / - 0ms
+[09:45:10] CLIENT RESPONSE [200] 7ms
+[09:45:10] CLIENT GET http://localhost:8080/
+[09:45:10] [GET] /
+[09:45:10] [200] GET / - 1ms
+[09:45:10] CLIENT RESPONSE [200] 6ms
+[09:45:10] CLIENT GET http://localhost:8080/
+[09:45:10] [GET] /
+[09:45:10] [200] GET / - 0ms
+[09:45:10] CLIENT RESPONSE [200] 6ms
+[09:45:11] CLIENT GET http://localhost:8080/
+[09:45:11] [GET] /
+[09:45:11] [200] GET / - 1ms
+[09:45:11] CLIENT RESPONSE [200] 7ms
+[09:45:11] CLIENT GET http://localhost:8080/
+[09:45:11] [GET] /
+[09:45:11] [200] GET / - 1ms
+[09:45:11] CLIENT RESPONSE [200] 6ms
+[09:45:11] CLIENT GET http://localhost:8080/
+[09:45:11] [GET] /
+[09:45:11] [200] GET / - 1ms
+[09:45:11] CLIENT RESPONSE [200] 5ms
+[09:45:11] CLIENT GET http://localhost:8080/
+[09:45:11] [GET] /
+[09:45:11] [200] GET / - 0ms
+[09:45:11] CLIENT RESPONSE [200] 7ms
+[09:45:14] CLIENT POST http://localhost:8080/
+[09:45:14] [POST] /
+[09:45:14] [200] POST / - 5ms
+[09:45:14] CLIENT RESPONSE [200] 30ms
+[09:45:14] CLIENT POST http://localhost:8080/
+[09:45:14] [POST] /
+[09:45:14] [200] POST / - 4ms
+[09:45:14] CLIENT RESPONSE [200] 15ms
+[09:45:15] CLIENT POST http://localhost:8080/
+[09:45:15] [POST] /
+[09:45:15] [200] POST / - 2ms
+[09:45:15] CLIENT RESPONSE [200] 13ms
+[09:45:15] CLIENT POST http://localhost:8080/
+[09:45:15] [POST] /
+[09:45:15] [200] POST / - 4ms
+[09:45:15] CLIENT RESPONSE [200] 20ms
+[09:45:15] CLIENT POST http://localhost:8080/
+[09:45:15] [POST] /
+[09:45:15] [200] POST / - 0ms
+[09:45:15] CLIENT RESPONSE [200] 19ms
+[09:45:15] CLIENT POST http://localhost:8080/
+[09:45:15] [POST] /
+[09:45:15] [200] POST / - 2ms
+[09:45:15] CLIENT RESPONSE [200] 32ms
+[09:45:15] CLIENT POST http://localhost:8080/
+[09:45:15] [POST] /
+[09:45:15] [200] POST / - 3ms
+[09:45:15] CLIENT RESPONSE [200] 15ms
+[09:45:15] CLIENT POST http://localhost:8080/
+[09:45:15] [POST] /
+[09:45:15] [200] POST / - 3ms
+[09:45:15] CLIENT RESPONSE [200] 14ms
+[09:45:15] CLIENT POST http://localhost:8080/
+[09:45:15] [POST] /
+[09:45:15] [200] POST / - 2ms
+[09:45:15] CLIENT RESPONSE [200] 16ms
+[09:45:16] CLIENT POST http://localhost:8080/
+[09:45:16] [POST] /
+[09:45:16] [200] POST / - 3ms
+[09:45:16] CLIENT RESPONSE [200] 14ms
+[09:45:16] CLIENT POST http://localhost:8080/
+[09:45:16] [POST] /
+[09:45:16] [200] POST / - 2ms
+[09:45:16] CLIENT RESPONSE [200] 13ms
+[09:45:16] CLIENT POST http://localhost:8080/
+[09:45:16] [POST] /
+[09:45:16] [200] POST / - 2ms
+[09:45:16] CLIENT RESPONSE [200] 22ms
+[09:45:16] CLIENT POST http://localhost:8080/
+[09:45:16] [POST] /
+[09:45:16] [200] POST / - 3ms
+[09:45:16] CLIENT RESPONSE [200] 16ms
+[09:45:16] CLIENT POST http://localhost:8080/
+[09:45:16] [POST] /
+[09:45:16] [200] POST / - 3ms
+[09:45:16] CLIENT RESPONSE [200] 14ms
+[09:45:16] CLIENT POST http://localhost:8080/
+[09:45:16] [POST] /
+[09:45:16] [200] POST / - 3ms
+[09:45:16] CLIENT RESPONSE [200] 13ms
+[09:45:16] CLIENT POST http://localhost:8080/
+[09:45:16] [POST] /
+[09:45:16] [200] POST / - 2ms
+[09:45:16] CLIENT RESPONSE [200] 12ms
+[09:45:17] CLIENT POST http://localhost:8080/
+[09:45:17] [POST] /
+[09:45:17] [200] POST / - 3ms
+[09:45:17] CLIENT RESPONSE [200] 14ms
+[09:45:17] CLIENT POST http://localhost:8080/
+[09:45:17] [POST] /
+[09:45:17] [200] POST / - 3ms
+[09:45:17] CLIENT RESPONSE [200] 32ms
+[09:45:17] CLIENT POST http://localhost:8080/
+[09:45:17] [POST] /
+[09:45:17] [200] POST / - 2ms
+[09:45:17] CLIENT RESPONSE [200] 11ms
+[09:45:17] CLIENT POST http://localhost:8080/
+[09:45:17] [POST] /
+[09:45:17] [200] POST / - 3ms
+[09:45:17] CLIENT RESPONSE [200] 14ms
+[09:45:17] CLIENT POST http://localhost:8080/
+[09:45:17] [POST] /
+[09:45:17] [200] POST / - 1ms
+[09:45:17] CLIENT RESPONSE [200] 5ms
+[09:45:17] CLIENT POST http://localhost:8080/
+[09:45:17] [POST] /
+[09:45:17] [200] POST / - 3ms
+[09:45:17] CLIENT RESPONSE [200] 13ms
+[09:45:17] CLIENT POST http://localhost:8080/
+[09:45:17] [POST] /
+[09:45:17] [200] POST / - 2ms
+[09:45:17] CLIENT RESPONSE [200] 14ms
+[09:45:17] CLIENT POST http://localhost:8080/
+[09:45:17] [POST] /
+[09:45:17] [200] POST / - 2ms
+[09:45:18] CLIENT RESPONSE [200] 13ms
+[09:45:18] CLIENT POST http://localhost:8080/
+[09:45:18] [POST] /
+[09:45:18] [200] POST / - 3ms
+[09:45:18] CLIENT RESPONSE [200] 14ms
+[09:45:18] CLIENT POST http://localhost:8080/
+[09:45:18] [POST] /
+[09:45:18] [200] POST / - 3ms
+[09:45:18] CLIENT RESPONSE [200] 14ms
+[09:45:18] CLIENT POST http://localhost:8080/
+[09:45:18] [POST] /
+[09:45:18] [200] POST / - 2ms
+[09:45:18] CLIENT RESPONSE [200] 13ms
+[09:45:18] CLIENT POST http://localhost:8080/
+[09:45:18] [POST] /
+[09:45:18] [200] POST / - 3ms
+[09:45:18] CLIENT RESPONSE [200] 14ms
+[09:45:18] CLIENT POST http://localhost:8080/
+[09:45:18] [POST] /
+[09:45:18] [200] POST / - 2ms
+[09:45:18] CLIENT RESPONSE [200] 14ms
+[09:45:18] CLIENT POST http://localhost:8080/
+[09:45:18] [POST] /
+[09:45:18] [200] POST / - 2ms
+[09:45:18] CLIENT RESPONSE [200] 15ms
+[09:45:18] CLIENT POST http://localhost:8080/
+[09:45:18] [POST] /
+[09:45:18] [200] POST / - 2ms
+[09:45:18] CLIENT RESPONSE [200] 12ms
+[09:45:19] CLIENT POST http://localhost:8080/
+[09:45:19] [POST] /
+[09:45:19] [200] POST / - 3ms
+[09:45:19] CLIENT RESPONSE [200] 15ms
+[09:45:19] CLIENT POST http://localhost:8080/
+[09:45:19] [POST] /
+[09:45:19] [200] POST / - 2ms
+[09:45:19] CLIENT RESPONSE [200] 12ms
+[09:45:19] CLIENT POST http://localhost:8080/
+[09:45:19] [POST] /
+[09:45:19] [200] POST / - 3ms
+[09:45:19] CLIENT RESPONSE [200] 13ms
+[09:45:19] CLIENT POST http://localhost:8080/
+[09:45:19] [POST] /
+[09:45:19] [200] POST / - 3ms
+[09:45:19] CLIENT RESPONSE [200] 14ms
+[09:45:19] CLIENT POST http://localhost:8080/
+[09:45:19] [POST] /
+[09:45:19] [200] POST / - 2ms
+[09:45:19] CLIENT RESPONSE [200] 13ms
+[09:45:19] CLIENT POST http://localhost:8080/
+[09:45:19] [POST] /
+[09:45:19] [200] POST / - 3ms
+[09:45:19] CLIENT RESPONSE [200] 14ms
+[09:45:19] CLIENT POST http://localhost:8080/
+[09:45:20] [POST] /
+[09:45:20] [200] POST / - 3ms
+[09:45:20] CLIENT RESPONSE [200] 14ms
+[09:45:20] CLIENT POST http://localhost:8080/
+[09:45:20] [POST] /
+[09:45:20] [200] POST / - 2ms
+[09:45:20] CLIENT RESPONSE [200] 14ms
+[09:45:20] CLIENT POST http://localhost:8080/
+[09:45:20] [POST] /
+[09:45:20] [200] POST / - 3ms
+[09:45:20] CLIENT RESPONSE [200] 13ms
+[09:45:20] CLIENT POST http://localhost:8080/
+[09:45:20] [POST] /
+[09:45:20] [200] POST / - 2ms
+[09:45:20] CLIENT RESPONSE [200] 13ms
+[09:45:20] CLIENT POST http://localhost:8080/
+[09:45:20] [POST] /
+[09:45:20] [200] POST / - 2ms
+[09:45:20] CLIENT RESPONSE [200] 12ms
+[09:45:20] CLIENT POST http://localhost:8080/
+[09:45:20] [POST] /
+[09:45:20] [200] POST / - 2ms
+[09:45:20] CLIENT RESPONSE [200] 13ms
+[09:45:20] CLIENT POST http://localhost:8080/
+[09:45:20] [POST] /
+[09:45:20] [200] POST / - 3ms
+[09:45:20] CLIENT RESPONSE [200] 15ms
+[09:45:21] CLIENT POST http://localhost:8080/
+[09:45:21] [POST] /
+[09:45:21] [200] POST / - 3ms
+[09:45:21] CLIENT RESPONSE [200] 14ms
+[09:45:21] CLIENT POST http://localhost:8080/
+[09:45:21] [POST] /
+[09:45:21] [200] POST / - 3ms
+[09:45:21] CLIENT RESPONSE [200] 15ms
+[09:45:21] CLIENT POST http://localhost:8080/
+[09:45:21] [POST] /
+[09:45:21] [200] POST / - 3ms
+[09:45:21] CLIENT RESPONSE [200] 14ms
+[09:45:21] CLIENT POST http://localhost:8080/
+[09:45:21] [POST] /
+[09:45:21] [200] POST / - 3ms
+[09:45:21] CLIENT RESPONSE [200] 16ms
+[09:45:21] CLIENT POST http://localhost:8080/
+[09:45:21] [POST] /
+[09:45:21] [200] POST / - 3ms
+[09:45:21] CLIENT RESPONSE [200] 13ms
+[09:45:21] CLIENT POST http://localhost:8080/
+[09:45:21] [POST] /
+[09:45:21] [200] POST / - 3ms
+[09:45:21] CLIENT RESPONSE [200] 14ms
+[09:45:22] CLIENT POST http://localhost:8080/
+[09:45:22] [POST] /
+[09:45:22] [200] POST / - 3ms
+[09:45:22] CLIENT RESPONSE [200] 14ms
+[09:45:22] CLIENT POST http://localhost:8080/
+[09:45:22] [POST] /
+[09:45:22] [200] POST / - 3ms
+[09:45:22] CLIENT RESPONSE [200] 14ms
+[09:45:22] CLIENT POST http://localhost:8080/
+[09:45:22] [POST] /
+[09:45:22] [200] POST / - 3ms
+[09:45:22] CLIENT RESPONSE [200] 34ms
+[09:45:22] CLIENT POST http://localhost:8080/
+[09:45:22] [POST] /
+[09:45:22] [200] POST / - 3ms
+[09:45:22] CLIENT RESPONSE [200] 12ms
+[09:45:22] CLIENT POST http://localhost:8080/
+[09:45:22] [POST] /
+[09:45:22] [200] POST / - 3ms
+[09:45:22] CLIENT RESPONSE [200] 14ms
+[09:45:22] CLIENT POST http://localhost:8080/
+[09:45:22] [POST] /
+[09:45:22] [200] POST / - 3ms
+[09:45:22] CLIENT RESPONSE [200] 14ms
+[09:45:22] CLIENT POST http://localhost:8080/
+[09:45:22] [POST] /
+[09:45:22] [200] POST / - 3ms
+[09:45:22] CLIENT RESPONSE [200] 13ms
+[09:45:23] CLIENT POST http://localhost:8080/
+[09:45:23] [POST] /
+[09:45:23] [200] POST / - 3ms
+[09:45:23] CLIENT RESPONSE [200] 13ms
+[09:45:23] CLIENT POST http://localhost:8080/
+[09:45:23] [POST] /
+[09:45:23] [200] POST / - 3ms
+[09:45:23] CLIENT RESPONSE [200] 59ms
+[09:45:23] CLIENT POST http://localhost:8080/
+[09:45:23] [POST] /
+[09:45:23] [200] POST / - 2ms
+[09:45:23] CLIENT RESPONSE [200] 8ms
+[09:45:23] CLIENT POST http://localhost:8080/
+[09:45:23] [POST] /
+[09:45:23] [200] POST / - 3ms
+[09:45:23] CLIENT RESPONSE [200] 15ms
+[09:45:23] CLIENT POST http://localhost:8080/
+[09:45:23] [POST] /
+[09:45:23] [200] POST / - 3ms
+[09:45:23] CLIENT RESPONSE [200] 14ms
+[09:45:23] CLIENT POST http://localhost:8080/
+[09:45:23] [POST] /
+[09:45:23] [200] POST / - 3ms
+[09:45:23] CLIENT RESPONSE [200] 13ms
+[09:45:23] CLIENT POST http://localhost:8080/
+[09:45:23] [POST] /
+[09:45:23] [200] POST / - 2ms
+[09:45:23] CLIENT RESPONSE [200] 13ms
+[09:45:24] CLIENT POST http://localhost:8080/
+[09:45:24] [POST] /
+[09:45:24] [200] POST / - 3ms
+[09:45:24] CLIENT RESPONSE [200] 31ms
+[09:45:24] CLIENT POST http://localhost:8080/
+[09:45:24] [POST] /
+[09:45:24] [200] POST / - 2ms
+[09:45:24] CLIENT RESPONSE [200] 15ms
+[09:45:24] CLIENT POST http://localhost:8080/
+[09:45:24] [POST] /
+[09:45:24] [200] POST / - 3ms
+[09:45:24] CLIENT RESPONSE [200] 14ms
+[09:45:24] CLIENT POST http://localhost:8080/
+[09:45:24] [POST] /
+[09:45:24] [200] POST / - 3ms
+[09:45:24] CLIENT RESPONSE [200] 13ms
+[09:45:24] CLIENT POST http://localhost:8080/
+[09:45:24] [POST] /
+[09:45:24] [200] POST / - 3ms
+[09:45:24] CLIENT RESPONSE [200] 15ms
+[09:45:24] CLIENT POST http://localhost:8080/
+[09:45:24] [POST] /
+[09:45:24] [200] POST / - 3ms
+[09:45:24] CLIENT RESPONSE [200] 14ms
+[09:45:24] CLIENT POST http://localhost:8080/
+[09:45:24] [POST] /
+[09:45:24] [200] POST / - 3ms
+[09:45:25] CLIENT RESPONSE [200] 38ms
+[09:45:25] CLIENT POST http://localhost:8080/
+[09:45:25] [POST] /
+[09:45:25] [200] POST / - 3ms
+[09:45:25] CLIENT RESPONSE [200] 14ms
+[09:45:25] CLIENT POST http://localhost:8080/
+[09:45:25] [POST] /
+[09:45:25] [200] POST / - 3ms
+[09:45:25] CLIENT RESPONSE [200] 13ms
+[09:45:25] CLIENT POST http://localhost:8080/
+[09:45:25] [POST] /
+[09:45:25] [200] POST / - 3ms
+[09:45:25] CLIENT RESPONSE [200] 14ms
+[09:45:25] CLIENT POST http://localhost:8080/
+[09:45:25] [POST] /
+[09:45:25] [200] POST / - 3ms
+[09:45:25] CLIENT RESPONSE [200] 15ms
+[09:45:25] CLIENT POST http://localhost:8080/
+[09:45:25] [POST] /
+[09:45:25] [200] POST / - 3ms
+[09:45:25] CLIENT RESPONSE [200] 13ms
+[09:45:25] CLIENT POST http://localhost:8080/
+[09:45:25] [POST] /
+[09:45:25] [200] POST / - 3ms
+[09:45:25] CLIENT RESPONSE [200] 24ms
+[09:45:26] CLIENT POST http://localhost:8080/
+[09:45:26] [POST] /
+[09:45:26] [200] POST / - 3ms
+[09:45:26] CLIENT RESPONSE [200] 13ms
+[09:45:26] CLIENT POST http://localhost:8080/
+[09:45:26] [POST] /
+[09:45:26] [200] POST / - 2ms
+[09:45:26] CLIENT RESPONSE [200] 13ms
+[09:45:26] CLIENT POST http://localhost:8080/
+[09:45:26] [POST] /
+[09:45:26] [200] POST / - 2ms
+[09:45:26] CLIENT RESPONSE [200] 14ms
+[09:45:26] CLIENT POST http://localhost:8080/
+[09:45:26] [POST] /
+[09:45:26] [200] POST / - 3ms
+[09:45:26] CLIENT RESPONSE [200] 13ms
+[09:45:26] CLIENT POST http://localhost:8080/
+[09:45:26] [POST] /
+[09:45:26] [200] POST / - 2ms
+[09:45:26] CLIENT RESPONSE [200] 12ms
+[09:45:26] CLIENT POST http://localhost:8080/
+[09:45:26] [POST] /
+[09:45:26] [200] POST / - 3ms
+[09:45:26] CLIENT RESPONSE [200] 22ms
+[09:45:27] CLIENT POST http://localhost:8080/
+[09:45:27] [POST] /
+[09:45:27] [200] POST / - 1ms
+[09:45:27] CLIENT RESPONSE [200] 7ms
+[09:45:27] CLIENT POST http://localhost:8080/
+[09:45:27] [POST] /
+[09:45:27] [200] POST / - 2ms
+[09:45:27] CLIENT RESPONSE [200] 13ms
+[09:45:27] CLIENT POST http://localhost:8080/
+[09:45:27] [POST] /
+[09:45:27] [200] POST / - 3ms
+[09:45:27] CLIENT RESPONSE [200] 14ms
+[09:45:27] CLIENT POST http://localhost:8080/
+[09:45:27] [POST] /
+[09:45:27] [200] POST / - 3ms
+[09:45:27] CLIENT RESPONSE [200] 14ms
+[09:45:27] CLIENT POST http://localhost:8080/
+[09:45:27] [POST] /
+[09:45:27] [200] POST / - 3ms
+[09:45:27] CLIENT RESPONSE [200] 13ms
+[09:45:28] CLIENT POST http://localhost:8080/
+[09:45:28] [POST] /
+[09:45:28] [200] POST / - 3ms
+[09:45:28] CLIENT RESPONSE [200] 12ms
+[09:45:28] CLIENT POST http://localhost:8080/
+[09:45:28] [POST] /
+[09:45:28] [200] POST / - 3ms
+[09:45:28] CLIENT RESPONSE [200] 15ms
+[09:45:28] CLIENT POST http://localhost:8080/
+[09:45:28] [POST] /
+[09:45:28] [200] POST / - 3ms
+[09:45:28] CLIENT RESPONSE [200] 16ms
+[09:45:28] CLIENT POST http://localhost:8080/
+[09:45:28] [POST] /
+[09:45:28] [200] POST / - 3ms
+[09:45:28] CLIENT RESPONSE [200] 14ms
+[09:45:29] CLIENT POST http://localhost:8080/
+[09:45:29] [POST] /
+[09:45:29] [200] POST / - 2ms
+[09:45:29] CLIENT RESPONSE [200] 13ms
+[09:45:29] CLIENT POST http://localhost:8080/
+[09:45:29] [POST] /
+[09:45:29] [200] POST / - 3ms
+[09:45:29] CLIENT RESPONSE [200] 17ms
+[09:45:29] CLIENT POST http://localhost:8080/
+[09:45:29] [POST] /
+[09:45:29] [200] POST / - 3ms
+[09:45:29] CLIENT RESPONSE [200] 13ms
+[09:45:29] CLIENT POST http://localhost:8080/
+[09:45:29] [POST] /
+[09:45:29] [200] POST / - 2ms
+[09:45:29] CLIENT RESPONSE [200] 13ms
+[09:45:29] CLIENT POST http://localhost:8080/
+[09:45:29] [POST] /
+[09:45:29] [200] POST / - 2ms
+[09:45:29] CLIENT RESPONSE [200] 13ms
+[09:45:29] CLIENT POST http://localhost:8080/
+[09:45:29] [POST] /
+[09:45:29] [200] POST / - 2ms
+[09:45:29] CLIENT RESPONSE [200] 14ms
+[09:45:30] CLIENT POST http://localhost:8080/
+[09:45:30] [POST] /
+[09:45:30] [200] POST / - 3ms
+[09:45:30] CLIENT RESPONSE [200] 14ms
+[09:45:37] Server stopped
